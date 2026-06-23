@@ -1,0 +1,1961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSC MTS Complete Cracker Guide</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap');
+
+  :root {
+    --navy: #0B1C3A;
+    --saffron: #FF6B00;
+    --gold: #F5A623;
+    --cream: #F8F4EE;
+    --green: #1A7A4A;
+    --light-green: #E8F5EF;
+    --red: #C0392B;
+    --light-red: #FDECEA;
+    --blue-tint: #EBF2FF;
+    --border: #D6D0C8;
+    --text: #1A1A1A;
+    --muted: #6B6560;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--cream);
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  /* HEADER */
+  header {
+    background: var(--navy);
+    color: white;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 280px; height: 280px;
+    background: var(--saffron);
+    opacity: 0.08;
+    border-radius: 50%;
+  }
+  header::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: 40%;
+    width: 180px; height: 180px;
+    background: var(--gold);
+    opacity: 0.07;
+    border-radius: 50%;
+  }
+  .header-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 24px 40px;
+    position: relative;
+    z-index: 1;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--saffron);
+    color: white;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 2px;
+    margin-bottom: 16px;
+  }
+  header h1 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: clamp(32px, 6vw, 52px);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+  }
+  header h1 span { color: var(--saffron); }
+  header p {
+    font-size: 15px;
+    color: rgba(255,255,255,0.65);
+    max-width: 500px;
+  }
+  .header-stats {
+    display: flex;
+    gap: 32px;
+    margin-top: 32px;
+    flex-wrap: wrap;
+  }
+  .stat {
+    display: flex;
+    flex-direction: column;
+  }
+  .stat-val {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--gold);
+  }
+  .stat-label {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  /* NAV */
+  nav {
+    background: white;
+    border-bottom: 2px solid var(--saffron);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  nav ul {
+    list-style: none;
+    display: flex;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  nav a {
+    display: inline-block;
+    padding: 14px 16px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+  }
+  nav a:hover, nav a.active {
+    color: var(--saffron);
+    border-bottom-color: var(--saffron);
+  }
+
+  /* MAIN */
+  main {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px 64px;
+  }
+
+  section {
+    margin-top: 48px;
+    scroll-margin-top: 60px;
+  }
+
+  .section-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--navy);
+    border-left: 4px solid var(--saffron);
+    padding-left: 14px;
+    margin-bottom: 20px;
+    letter-spacing: 0.3px;
+  }
+
+  /* CARDS */
+  .card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 14px;
+  }
+  .card h3 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  .card p, .card li {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.65;
+  }
+  .card ul { padding-left: 18px; }
+  .card li { margin-bottom: 4px; }
+
+  /* GRID */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  @media (max-width: 560px) { .grid-2 { grid-template-columns: 1fr; } }
+
+  /* EXAM PATTERN TABLE */
+  .table-wrap { overflow-x: auto; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  thead { background: var(--navy); color: white; }
+  th {
+    padding: 12px 16px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    text-align: left;
+  }
+  td {
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--border);
+    color: #333;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:nth-child(even) { background: #FAFAF8; }
+  .highlight-row td { color: var(--navy); font-weight: 600; }
+
+  /* SUBJECT BLOCKS */
+  .subject-block {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 14px;
+    overflow: hidden;
+  }
+  .subject-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .subject-header:hover { background: #FAFAF8; }
+  .subject-icon {
+    width: 36px; height: 36px;
+    border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .subject-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--navy);
+    flex: 1;
+  }
+  .subject-meta {
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .chevron {
+    color: var(--muted);
+    transition: transform 0.25s;
+    font-size: 18px;
+  }
+  .subject-body {
+    display: none;
+    padding: 0 20px 18px;
+    border-top: 1px solid var(--border);
+  }
+  .subject-body.open { display: block; }
+  .subject-header.open .chevron { transform: rotate(180deg); }
+
+  .topic-list {
+    list-style: none;
+    padding: 12px 0 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  @media (max-width: 500px) { .topic-list { grid-template-columns: 1fr; } }
+  .topic-list li {
+    font-size: 13px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: #333;
+    line-height: 1.5;
+  }
+  .topic-list li::before {
+    content: '›';
+    color: var(--saffron);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 0;
+  }
+
+  /* TIPS PILLS */
+  .tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  .tip-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+  }
+  .tip-card .tip-icon { font-size: 22px; margin-bottom: 8px; }
+  .tip-card h4 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+  .tip-card p { font-size: 13px; color: var(--muted); }
+
+  /* TIMELINE */
+  .timeline {
+    position: relative;
+    padding-left: 28px;
+  }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px; top: 4px; bottom: 4px;
+    width: 2px;
+    background: var(--border);
+  }
+  .tl-item {
+    position: relative;
+    margin-bottom: 22px;
+  }
+  .tl-item::before {
+    content: '';
+    position: absolute;
+    left: -24px; top: 6px;
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: var(--saffron);
+    border: 2px solid white;
+    box-shadow: 0 0 0 2px var(--saffron);
+  }
+  .tl-week {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--saffron);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 3px;
+  }
+  .tl-title {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+  }
+  .tl-desc {
+    font-size: 13px;
+    color: #555;
+  }
+
+  /* ALERT BOXES */
+  .alert {
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    font-size: 14px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .alert-icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+  .alert.green { background: var(--light-green); border-left: 4px solid var(--green); color: #1a4a30; }
+  .alert.red { background: var(--light-red); border-left: 4px solid var(--red); color: #6b1a14; }
+  .alert.blue { background: var(--blue-tint); border-left: 4px solid #2563EB; color: #1e3a7a; }
+
+  /* BOOKS */
+  .book-study-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 4px;
+  }
+  @media (max-width: 560px) { .book-study-grid { grid-template-columns: 1fr; } }
+  .bsg-col { display: flex; flex-direction: column; gap: 8px; }
+  .bsg-head {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    letter-spacing: 0.3px;
+  }
+  .bsg-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .bsg-list li {
+    font-size: 13px;
+    color: #333;
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    line-height: 1.45;
+  }
+  .bsg-list li::before {
+    content: '›';
+    color: var(--saffron);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  /* PDF LINKS */
+  a.pdf-link {
+    color: #1565C0;
+    font-weight: 600;
+    font-size: 13px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  a.pdf-link:hover { text-decoration: underline; color: var(--saffron); }
+
+  /* STUDY NOTES */
+  .notes-block { padding-top: 10px; }
+  .notes-topic {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--navy);
+    background: var(--blue-tint);
+    border-left: 3px solid var(--saffron);
+    padding: 6px 12px;
+    border-radius: 0 4px 4px 0;
+    margin: 14px 0 8px;
+  }
+  .notes-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .notes-list li {
+    font-size: 13px;
+    color: #2a2a2a;
+    line-height: 1.55;
+    padding: 5px 10px;
+    background: #FAFAF8;
+    border-radius: 4px;
+    border-left: 2px solid var(--border);
+    display: block;
+  }
+  .notes-list li strong { color: var(--navy); }
+
+  /* PROGRESS TRACKER */
+  #tracker { background: var(--navy); border-radius: 12px; padding: 24px; color: white; }
+  #tracker h3 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--gold);
+  }
+  .tracker-items { display: flex; flex-direction: column; gap: 10px; }
+  .tracker-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    padding: 10px 14px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 6px;
+    transition: background 0.2s;
+  }
+  .tracker-item:hover { background: rgba(255,255,255,0.10); }
+  .tracker-check {
+    width: 20px; height: 20px;
+    border-radius: 4px;
+    border: 2px solid rgba(255,255,255,0.3);
+    flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px;
+    transition: all 0.2s;
+  }
+  .tracker-item.done .tracker-check {
+    background: var(--saffron);
+    border-color: var(--saffron);
+    color: white;
+  }
+  .tracker-label { font-size: 14px; color: rgba(255,255,255,0.8); }
+  .tracker-item.done .tracker-label { text-decoration: line-through; color: rgba(255,255,255,0.4); }
+  .progress-bar-wrap {
+    margin-top: 16px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 100px;
+    height: 8px;
+    overflow: hidden;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--saffron), var(--gold));
+    border-radius: 100px;
+    transition: width 0.4s ease;
+    width: 0%;
+  }
+  .progress-text {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 6px;
+    text-align: right;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.4);
+    text-align: center;
+    padding: 24px;
+    font-size: 13px;
+  }
+  footer span { color: var(--saffron); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="badge">Complete Zero-to-Crack Guide</div>
+    <h1>SSC <span>MTS</span> Cracker<br>Full Roadmap</h1>
+    <p>Everything you need — exam pattern, syllabus, study plan, books & strategy — in one place.</p>
+    <div class="header-stats">
+      <div class="stat"><span class="stat-val">2</span><span class="stat-label">Tiers / Papers</span></div>
+      <div class="stat"><span class="stat-val">100</span><span class="stat-label">Marks (Tier 1)</span></div>
+      <div class="stat"><span class="stat-val">90</span><span class="stat-label">Minutes</span></div>
+      <div class="stat"><span class="stat-val">10th</span><span class="stat-label">Pass Required</span></div>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#overview" class="active">Overview</a></li>
+    <li><a href="#pattern">Exam Pattern</a></li>
+    <li><a href="#syllabus">Syllabus</a></li>
+    <li><a href="#plan">Study Plan</a></li>
+    <li><a href="#books">Free PDFs</a></li>
+    <li><a href="#notes">Study Notes</a></li>
+    <li><a href="#strategy">Strategy</a></li>
+    <li><a href="#tracker">Tracker</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- OVERVIEW -->
+  <section id="overview">
+    <div class="section-title">What is SSC MTS?</div>
+
+    <div class="card">
+      <h3>About the Exam</h3>
+      <p>SSC MTS (Multi Tasking Staff) is conducted by the Staff Selection Commission for Group-C, non-gazetted, non-ministerial posts under Central Government departments. It is one of the most accessible government exams — requiring only a 10th pass (Matriculation) and open to candidates aged 18–25 years.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>🎯 Eligibility</h3>
+        <ul>
+          <li><strong>Education:</strong> Matriculation (10th Pass) from recognized board</li>
+          <li><strong>Age:</strong> 18–25 years (relaxation for SC/ST/OBC/PwD/Ex-SM)</li>
+          <li><strong>Nationality:</strong> Indian Citizen</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>💼 Job Profile & Pay</h3>
+        <ul>
+          <li><strong>Pay Level:</strong> Level-1 (₹18,000–₹56,900)</li>
+          <li><strong>Roles:</strong> Peon, Daftary, Jamadar, Junior Gestetner Operator, Chowkidar, Safaiwala</li>
+          <li><strong>Posting:</strong> Central Govt. offices across India</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="alert blue">
+      <span class="alert-icon">ℹ️</span>
+      <div><strong>2024 Update:</strong> SSC MTS now has Tier-1 (CBT) and Tier-2 (Descriptive/Skill Test). There is <strong>no negative marking</strong> in Tier-1, making it a high-attempt exam. Always verify the latest notification on <strong>ssc.gov.in</strong>.</div>
+    </div>
+  </section>
+
+  <!-- EXAM PATTERN -->
+  <section id="pattern">
+    <div class="section-title">Exam Pattern</div>
+
+    <div class="card">
+      <h3>Tier 1 — Computer Based Test (CBT)</h3>
+      <div class="table-wrap" style="margin-top:12px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Subject</th>
+              <th>Questions</th>
+              <th>Marks</th>
+              <th>Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Numerical & Mathematical Ability</td>
+              <td>20</td>
+              <td>60</td>
+              <td rowspan="3" style="vertical-align:middle; font-weight:600; color:var(--navy);">90 Min<br><small style="font-weight:400; color:var(--muted);">(120 for PwD)</small></td>
+            </tr>
+            <tr>
+              <td>Reasoning Ability & Problem Solving</td>
+              <td>20</td>
+              <td>60</td>
+            </tr>
+            <tr>
+              <td>General Awareness</td>
+              <td>25</td>
+              <td>75</td>
+            </tr>
+            <tr>
+              <td>English Language & Comprehension</td>
+              <td>25</td>
+              <td>75</td>
+            </tr>
+            <tr class="highlight-row">
+              <td><strong>Total</strong></td>
+              <td><strong>90</strong></td>
+              <td><strong>270</strong></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="alert green" style="margin-top:14px; margin-bottom:0;">
+        <span class="alert-icon">✅</span>
+        <div><strong>No Negative Marking in Tier 1.</strong> Attempt ALL questions. Even guessing gives you a chance of 3 marks per correct answer.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Tier 2 — Paper I & Paper II</h3>
+      <div class="table-wrap" style="margin-top:12px;">
+        <table>
+          <thead>
+            <tr><th>Paper</th><th>Type</th><th>Marks</th><th>Time</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paper I — English / Hindi Essay & Letter</td>
+              <td>Descriptive (Offline)</td>
+              <td>50</td>
+              <td>45 Min</td>
+            </tr>
+            <tr>
+              <td>Paper II — Skill Test (Typing/Data Entry)</td>
+              <td>Qualifying only</td>
+              <td>—</td>
+              <td>15 Min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:13px; color:var(--muted); margin-top:10px;">Paper II is qualifying — marks don't count in merit. Paper I marks are added to Tier 1 for final selection.</p>
+    </div>
+  </section>
+
+  <!-- SYLLABUS -->
+  <section id="syllabus">
+    <div class="section-title">Complete Syllabus Breakdown</div>
+
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#FFF3E0;">🔢</div>
+        <span class="subject-title">Numerical & Mathematical Ability</span>
+        <span class="subject-meta">20 Q · 60 Marks</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert blue" style="margin-top:0; margin-bottom:10px;">
+          <span class="alert-icon">💡</span>
+          <div>Focus on Speed + Accuracy. Questions are of Class 8–10 level. Shortcuts and mental math are key.</div>
+        </div>
+        <ul class="topic-list">
+          <li>Number System & Simplification</li>
+          <li>LCM and HCF</li>
+          <li>Ratio & Proportion</li>
+          <li>Percentage</li>
+          <li>Average</li>
+          <li>Profit, Loss & Discount</li>
+          <li>Simple & Compound Interest</li>
+          <li>Time, Speed & Distance</li>
+          <li>Time & Work</li>
+          <li>Fractions & Decimals</li>
+          <li>Mensuration (2D & 3D)</li>
+          <li>Basic Algebra</li>
+          <li>Data Interpretation (Bar/Pie/Table)</li>
+          <li>Square Roots & Cube Roots</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#F3E5F5;">🧠</div>
+        <span class="subject-title">Reasoning Ability & Problem Solving</span>
+        <span class="subject-meta">20 Q · 60 Marks</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert blue" style="margin-top:0; margin-bottom:10px;">
+          <span class="alert-icon">💡</span>
+          <div>High-scoring section. Pattern recognition, series, and coding-decoding are most frequent. Practice daily.</div>
+        </div>
+        <ul class="topic-list">
+          <li>Analogy (Verbal & Non-Verbal)</li>
+          <li>Classification / Odd One Out</li>
+          <li>Coding – Decoding</li>
+          <li>Series (Number & Alphabetical)</li>
+          <li>Blood Relations</li>
+          <li>Direction & Distance</li>
+          <li>Ranking & Order</li>
+          <li>Syllogism</li>
+          <li>Matrix / Figure Series</li>
+          <li>Embedded Figures</li>
+          <li>Mirror & Water Image</li>
+          <li>Dice & Cube</li>
+          <li>Paper Folding</li>
+          <li>Venn Diagram</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#E8F5E9;">🌍</div>
+        <span class="subject-title">General Awareness</span>
+        <span class="subject-meta">25 Q · 75 Marks</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert blue" style="margin-top:0; margin-bottom:10px;">
+          <span class="alert-icon">💡</span>
+          <div>Highest marks section. Read Lucent GK thoroughly. For current affairs, follow last 6 months of news.</div>
+        </div>
+        <ul class="topic-list">
+          <li>Indian History (Ancient, Medieval, Modern)</li>
+          <li>Geography (India & World)</li>
+          <li>Indian Polity & Constitution</li>
+          <li>Indian Economy</li>
+          <li>General Science (Physics, Chemistry, Biology)</li>
+          <li>Static GK (Capitals, Currencies, Awards)</li>
+          <li>Current Affairs (Last 6 months)</li>
+          <li>Sports & Games</li>
+          <li>Books & Authors</li>
+          <li>Important Dates & Days</li>
+          <li>Schemes & Policies</li>
+          <li>Art & Culture</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#E3F2FD;">📝</div>
+        <span class="subject-title">English Language & Comprehension</span>
+        <span class="subject-meta">25 Q · 75 Marks</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert blue" style="margin-top:0; margin-bottom:10px;">
+          <span class="alert-icon">💡</span>
+          <div>Vocab + Grammar are pillars. Read 10–15 new words daily. Solve reading comprehension last in the section.</div>
+        </div>
+        <ul class="topic-list">
+          <li>Reading Comprehension</li>
+          <li>Fill in the Blanks</li>
+          <li>Spotting Errors</li>
+          <li>Sentence Improvement</li>
+          <li>Active & Passive Voice</li>
+          <li>Direct & Indirect Speech</li>
+          <li>Synonyms & Antonyms</li>
+          <li>Idioms & Phrases</li>
+          <li>One Word Substitution</li>
+          <li>Spelling Correction</li>
+          <li>Cloze Test</li>
+          <li>Para Jumbles (Sentence Arrangement)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#FFF8E1;">✍️</div>
+        <span class="subject-title">Tier 2 — Essay & Letter Writing</span>
+        <span class="subject-meta">50 Marks · 45 Min</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert green" style="margin-top:0; margin-bottom:10px;">
+          <span class="alert-icon">✅</span>
+          <div>Prepare in either Hindi or English. Practice 2–3 essays and letters every week from 3 months before exam.</div>
+        </div>
+        <ul class="topic-list">
+          <li>Essay (Social/Economic/Environment topics)</li>
+          <li>Formal Letter (Application / Complaint)</li>
+          <li>Informal Letter (to friend/relative)</li>
+          <li>Precis Writing (optional practice)</li>
+          <li>Current Social Issues</li>
+          <li>National Schemes & Policies topics</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDY PLAN -->
+  <section id="plan">
+    <div class="section-title">3-Month Study Plan (Zero to Crack)</div>
+
+    <div class="alert green">
+      <span class="alert-icon">📅</span>
+      <div><strong>Daily Commitment:</strong> 4–5 hours/day is enough if consistent. Divide: 1.5 hr Maths, 1 hr Reasoning, 1 hr GK, 1 hr English + 30 min revision.</div>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-week">Month 1 — Weeks 1–4</div>
+        <div class="tl-title">🏗️ Foundation Building</div>
+        <div class="tl-desc">Master basics: Number system, Percentage, Ratio for Maths. Analogy, Series, Coding-Decoding for Reasoning. Parts of speech, Tenses, Vocabulary for English. Read Lucent GK Chapters 1–10 for GK. Do NOT attempt mock tests yet — build concepts first.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-week">Month 2 — Weeks 5–8</div>
+        <div class="tl-title">⚙️ Topic Completion + Practice</div>
+        <div class="tl-desc">Finish all Maths topics. Complete Reasoning fully. English: Finish grammar rules + 300 vocab words. GK: Finish Lucent + start monthly current affairs. Start section-wise practice sets (50–100 Qs per subject). Aim: 1 mock test per week from Week 7.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-week">Month 3 — Weeks 9–12</div>
+        <div class="tl-title">🚀 Mock Tests + Revision</div>
+        <div class="tl-desc">2–3 full mock tests per week. Analyze every wrong answer. Maintain an error log. Revise weak topics daily. Solve 3–4 previous year papers. Week 12: Only revision + light mock test daily. No new topics. Stay calm and sleep well.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>📆 Daily Schedule Template</h3>
+      <div class="table-wrap" style="margin-top:10px;">
+        <table>
+          <thead><tr><th>Time Slot</th><th>Activity</th></tr></thead>
+          <tbody>
+            <tr><td>6:00 – 7:30 AM</td><td>Mathematics (Concepts or Practice)</td></tr>
+            <tr><td>8:00 – 9:00 AM</td><td>Reasoning (Topic-wise or Mock)</td></tr>
+            <tr><td>10:00 – 11:00 AM</td><td>English (Grammar + Vocabulary)</td></tr>
+            <tr><td>5:00 – 6:30 PM</td><td>General Awareness (Lucent + Current Affairs)</td></tr>
+            <tr><td>9:00 – 9:30 PM</td><td>Revision + Error Log Review</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE PDFs -->
+  <section id="books">
+    <div class="section-title">📥 Free Legal Study Material & PDFs</div>
+
+    <div class="alert green">
+      <span class="alert-icon">✅</span>
+      <div><strong>100% Free & Legal.</strong> All links below are from official government websites or openly licensed sources. No piracy, no payment needed. Click any link to open directly.</div>
+    </div>
+
+    <!-- NCERT -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#E8F5E9; font-size:22px;">🏛️</div>
+        <div style="flex:1">
+          <div class="subject-title">NCERT Books (Class 6–10) — Best for MTS</div>
+          <div style="font-size:12px; color:var(--muted);">ncert.nic.in · Completely Free · Government of India</div>
+        </div>
+        <span class="subject-meta" style="background:#E8F5E9; color:#1A7A4A; padding:3px 8px; border-radius:20px; font-size:11px; font-weight:600;">MOST IMPORTANT</span>
+        <span class="chevron" style="margin-left:10px;">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert blue" style="margin-top:0; margin-bottom:12px;">
+          <span class="alert-icon">💡</span>
+          <div>SSC MTS is a 10th level exam. NCERT books Class 6–10 cover 80% of the entire syllabus. These are the most important free PDFs you can get. Go to <strong>ncert.nic.in → Textbooks → Select Class & Subject → Download PDF</strong></div>
+        </div>
+        <div class="book-study-grid">
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">📐 Maths — Download These</div>
+            <ul class="bsg-list">
+              <li><a href="https://ncert.nic.in/textbook.php?femh1=0-15" target="_blank" class="pdf-link">Class 6 Maths PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?gemh1=0-15" target="_blank" class="pdf-link">Class 7 Maths PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?hemh1=0-16" target="_blank" class="pdf-link">Class 8 Maths PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?iemh1=0-15" target="_blank" class="pdf-link">Class 9 Maths PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?jemh1=0-15" target="_blank" class="pdf-link">Class 10 Maths PDF →</a></li>
+            </ul>
+            <div class="bsg-head" style="background:#E3F2FD; color:#1565C0; margin-top:10px;">🌍 Social Science (History + Geography + Polity)</div>
+            <ul class="bsg-list">
+              <li><a href="https://ncert.nic.in/textbook.php?fess1=0-9" target="_blank" class="pdf-link">Class 6 Social Science →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?lass1=0-9" target="_blank" class="pdf-link">Class 7 Social Science →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?hess1=0-9" target="_blank" class="pdf-link">Class 8 Social Science →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?iess1=0-6" target="_blank" class="pdf-link">Class 9 Social Science →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?jess1=0-8" target="_blank" class="pdf-link">Class 10 Social Science →</a></li>
+            </ul>
+          </div>
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#F3E5F5; color:#6A1B9A;">🔬 Science (Physics + Chemistry + Bio)</div>
+            <ul class="bsg-list">
+              <li><a href="https://ncert.nic.in/textbook.php?fesc1=0-16" target="_blank" class="pdf-link">Class 6 Science PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?gesc1=0-18" target="_blank" class="pdf-link">Class 7 Science PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?hesc1=0-18" target="_blank" class="pdf-link">Class 8 Science PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?iesc1=0-15" target="_blank" class="pdf-link">Class 9 Science PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?jesc1=0-16" target="_blank" class="pdf-link">Class 10 Science PDF →</a></li>
+            </ul>
+            <div class="bsg-head" style="background:#FFF3E0; color:#E65100; margin-top:10px;">📝 English</div>
+            <ul class="bsg-list">
+              <li><a href="https://ncert.nic.in/textbook.php?fehl1=0-10" target="_blank" class="pdf-link">Class 6 English PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?gehl1=0-10" target="_blank" class="pdf-link">Class 7 English PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?hehl1=0-10" target="_blank" class="pdf-link">Class 8 English PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?iehl1=0-10" target="_blank" class="pdf-link">Class 9 English PDF →</a></li>
+              <li><a href="https://ncert.nic.in/textbook.php?jehl1=0-12" target="_blank" class="pdf-link">Class 10 English PDF →</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SSC OFFICIAL -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#FFF3E0; font-size:22px;">🏢</div>
+        <div style="flex:1">
+          <div class="subject-title">SSC Official Previous Year Papers</div>
+          <div style="font-size:12px; color:var(--muted);">ssc.gov.in · Official Government Source · Free</div>
+        </div>
+        <span class="subject-meta" style="background:#FDECEA; color:#C0392B; padding:3px 8px; border-radius:20px; font-size:11px; font-weight:600;">MUST DOWNLOAD</span>
+        <span class="chevron" style="margin-left:10px;">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="book-study-grid" style="margin-top:8px;">
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">🔗 Official SSC Links</div>
+            <ul class="bsg-list">
+              <li><a href="https://ssc.gov.in/portal/previous-question-papers" target="_blank" class="pdf-link">SSC Previous Question Papers →</a></li>
+              <li><a href="https://ssc.gov.in/portal/latestnotice" target="_blank" class="pdf-link">SSC Latest Notifications →</a></li>
+              <li><a href="https://ssc.gov.in/portal/results" target="_blank" class="pdf-link">SSC Results & Cut-offs →</a></li>
+              <li><a href="https://ssc.gov.in/portal/syllabus" target="_blank" class="pdf-link">SSC Official Syllabus PDF →</a></li>
+            </ul>
+          </div>
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#EBF2FF; color:#1e3a7a;">📋 How to Use Official Papers</div>
+            <ul class="bsg-list">
+              <li>Download papers from the last 5 years</li>
+              <li>Solve each under 90-minute timed conditions</li>
+              <li>Note which topics repeat most — those are your priority</li>
+              <li>Check official answer keys (available on same page)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- IGNOU -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#F3E5F5; font-size:22px;">🎓</div>
+        <div style="flex:1">
+          <div class="subject-title">IGNOU Free Study Material (eGyankosh)</div>
+          <div style="font-size:12px; color:var(--muted);">egyankosh.ac.in · IGNOU Government University · Free</div>
+        </div>
+        <span class="subject-meta" style="background:#F3E5F5; color:#6A1B9A; padding:3px 8px; border-radius:20px; font-size:11px; font-weight:600;">GK & ENGLISH</span>
+        <span class="chevron" style="margin-left:10px;">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert blue" style="margin-top:0; margin-bottom:12px;">
+          <span class="alert-icon">💡</span>
+          <div>IGNOU's eGyankosh has thousands of free study materials on History, Geography, Polity, English Grammar — perfect for GK preparation. Search any topic.</div>
+        </div>
+        <div class="book-study-grid">
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">🔗 Direct Links</div>
+            <ul class="bsg-list">
+              <li><a href="https://egyankosh.ac.in/handle/123456789/12" target="_blank" class="pdf-link">IGNOU History Materials →</a></li>
+              <li><a href="https://egyankosh.ac.in" target="_blank" class="pdf-link">eGyankosh Main Portal →</a></li>
+              <li><a href="https://egyankosh.ac.in/handle/123456789/4" target="_blank" class="pdf-link">IGNOU English Grammar →</a></li>
+            </ul>
+          </div>
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#EBF2FF; color:#1e3a7a;">📖 How to Use</div>
+            <ul class="bsg-list">
+              <li>Go to egyankosh.ac.in → Browse by Subject</li>
+              <li>Search "Indian History", "Geography", "Political Science"</li>
+              <li>Download PDFs of relevant units/chapters</li>
+              <li>These are university-level but simplified — easy to read</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FREE MOCK + YOUTUBE -->
+    <div class="card" style="margin-top:14px;">
+      <h3>🎥 Free Video Lectures + Mock Tests</h3>
+      <div class="book-study-grid" style="margin-top:12px;">
+        <div class="bsg-col">
+          <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">YouTube (Free Full Courses)</div>
+          <ul class="bsg-list">
+            <li><a href="https://www.youtube.com/@PWSSCWallah" target="_blank" class="pdf-link">SSC Wallah (PW) — Full MTS Course →</a></li>
+            <li><a href="https://www.youtube.com/@Adda247" target="_blank" class="pdf-link">Adda247 — All Subjects Daily →</a></li>
+            <li><a href="https://www.youtube.com/@StudyIQEducation" target="_blank" class="pdf-link">Study IQ — GK & Current Affairs →</a></li>
+            <li><a href="https://www.youtube.com/@wifistudy" target="_blank" class="pdf-link">Wifistudy — Maths Tricks →</a></li>
+            <li><a href="https://www.youtube.com/@UnacademySSC" target="_blank" class="pdf-link">Unacademy SSC — Reasoning & English →</a></li>
+          </ul>
+        </div>
+        <div class="bsg-col">
+          <div class="bsg-head" style="background:#EBF2FF; color:#1e3a7a;">Free Mock Test Sites</div>
+          <ul class="bsg-list">
+            <li><a href="https://testbook.com/ssc-mts" target="_blank" class="pdf-link">Testbook — Free SSC MTS Mocks →</a></li>
+            <li><a href="https://www.oliveboard.in/ssc-mts/" target="_blank" class="pdf-link">Oliveboard — Free Mocks →</a></li>
+            <li><a href="https://www.adda247.com/product-testseries/ssc-mts" target="_blank" class="pdf-link">Adda247 — Free Test Series →</a></li>
+            <li><a href="https://gktoday.in" target="_blank" class="pdf-link">GKToday — Daily Current Affairs →</a></li>
+            <li><a href="https://www.drishtiias.com/current-affairs-today" target="_blank" class="pdf-link">Drishti IAS — Free Notes →</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDY NOTES -->
+  <section id="notes">
+    <div class="section-title">📖 Complete Subject-wise Study Notes</div>
+    <div class="alert blue">
+      <span class="alert-icon">📌</span>
+      <div>These notes are written from scratch covering all SSC MTS topics. Read, revise, and use as quick reference. Tap each subject to expand.</div>
+    </div>
+
+    <!-- MATHS NOTES -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#FFF3E0; font-size:22px;">🔢</div>
+        <span class="subject-title">Mathematics — Key Formulas & Concepts</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="notes-block">
+          <div class="notes-topic">📌 Number System</div>
+          <ul class="notes-list">
+            <li>Natural Numbers: 1, 2, 3... &nbsp;|&nbsp; Whole Numbers: 0, 1, 2... &nbsp;|&nbsp; Integers: ...−2,−1,0,1,2...</li>
+            <li>Prime numbers up to 50: 2,3,5,7,11,13,17,19,23,29,31,37,41,43,47</li>
+            <li>Divisibility: By 2→last digit even | By 3→digit sum÷3 | By 4→last 2 digits÷4 | By 9→digit sum÷9 | By 11→(odd position sum − even position sum)÷11</li>
+            <li>LCM × HCF = Product of two numbers</li>
+          </ul>
+
+          <div class="notes-topic">📌 Percentage</div>
+          <ul class="notes-list">
+            <li>x% of y = (x × y) / 100</li>
+            <li>A is what % of B = (A/B) × 100</li>
+            <li>% increase = (Increase/Original) × 100</li>
+            <li>If price increases by r%, to keep spending same → reduce consumption by r/(100+r) × 100 %</li>
+            <li>Net % change for two successive changes a% and b% = a + b + ab/100</li>
+          </ul>
+
+          <div class="notes-topic">📌 Profit & Loss</div>
+          <ul class="notes-list">
+            <li>Profit % = (Profit / CP) × 100 &nbsp;|&nbsp; Loss % = (Loss / CP) × 100</li>
+            <li>SP = CP × (100 + Profit%) / 100 &nbsp;|&nbsp; SP = CP × (100 − Loss%) / 100</li>
+            <li>If article sold at x% profit and another at x% loss for same SP → always a loss of (x²/100)%</li>
+            <li>Discount = Marked Price − Selling Price &nbsp;|&nbsp; Discount% = (Discount / MP) × 100</li>
+          </ul>
+
+          <div class="notes-topic">📌 Simple & Compound Interest</div>
+          <ul class="notes-list">
+            <li>SI = (P × R × T) / 100 &nbsp;|&nbsp; Amount = P + SI</li>
+            <li>CI = P(1 + R/100)ᵀ − P</li>
+            <li>Difference CI−SI for 2 years = P(R/100)²</li>
+            <li>Rule of 72: Money doubles in ≈ 72/R years (approximate)</li>
+          </ul>
+
+          <div class="notes-topic">📌 Time & Work</div>
+          <ul class="notes-list">
+            <li>If A finishes work in x days → A's 1 day work = 1/x</li>
+            <li>A+B together finish in = xy/(x+y) days</li>
+            <li>LCM Method: Assume total work = LCM of days. Find per-day work of each. Add for combined.</li>
+            <li>If A is twice as fast as B, and B takes n days → A takes n/2 days</li>
+          </ul>
+
+          <div class="notes-topic">📌 Time, Speed & Distance</div>
+          <ul class="notes-list">
+            <li>Speed = Distance / Time &nbsp;|&nbsp; D = S × T &nbsp;|&nbsp; T = D / S</li>
+            <li>Convert km/h to m/s: × 5/18 &nbsp;|&nbsp; m/s to km/h: × 18/5</li>
+            <li>Average speed (same distance) = 2ab/(a+b) where a,b are speeds</li>
+            <li>Relative speed: Same direction = |a−b| &nbsp;|&nbsp; Opposite direction = a+b</li>
+            <li>Train crossing a pole: Time = Length of train / Speed</li>
+            <li>Train crossing a platform: Time = (Length of train + Length of platform) / Speed</li>
+          </ul>
+
+          <div class="notes-topic">📌 Ratio & Proportion / Average</div>
+          <ul class="notes-list">
+            <li>If A:B = x:y and B:C = p:q then A:B:C = xp : yp : yq</li>
+            <li>Average = Sum of all values / Number of values</li>
+            <li>If avg of n numbers is A and one number x is replaced by y → new avg = A + (y−x)/n</li>
+            <li>Weighted Average = (a₁w₁ + a₂w₂) / (w₁ + w₂)</li>
+          </ul>
+
+          <div class="notes-topic">📌 Mensuration Formulas</div>
+          <ul class="notes-list">
+            <li>Rectangle: Area = l×b &nbsp;|&nbsp; Perimeter = 2(l+b)</li>
+            <li>Square: Area = a² &nbsp;|&nbsp; Perimeter = 4a &nbsp;|&nbsp; Diagonal = a√2</li>
+            <li>Triangle: Area = ½ × base × height &nbsp;|&nbsp; Heron's: √s(s−a)(s−b)(s−c) where s=(a+b+c)/2</li>
+            <li>Circle: Area = πr² &nbsp;|&nbsp; Circumference = 2πr (use π = 22/7 or 3.14)</li>
+            <li>Cylinder: Volume = πr²h &nbsp;|&nbsp; CSA = 2πrh &nbsp;|&nbsp; TSA = 2πr(r+h)</li>
+            <li>Cone: Volume = ⅓πr²h &nbsp;|&nbsp; Slant height l = √(r²+h²)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- REASONING NOTES -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#F3E5F5; font-size:22px;">🧠</div>
+        <span class="subject-title">Reasoning — Tricks & Shortcuts</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="notes-block">
+          <div class="notes-topic">📌 Alphabet Series Basics</div>
+          <ul class="notes-list">
+            <li>Position of letters: A=1, B=2, C=3 ... Z=26. Memorize EJOTY trick: E=5, J=10, O=15, T=20, Y=25</li>
+            <li>Opposite letters: A↔Z, B↔Y, C↔X ... sum of opposites = 27</li>
+            <li>For reverse position: position from end = 27 − position from start</li>
+          </ul>
+
+          <div class="notes-topic">📌 Coding–Decoding</div>
+          <ul class="notes-list">
+            <li>Letter shifting: If A→C (shift +2), then B→D, C→E and so on</li>
+            <li>Reverse coding: If A→Z, B→Y ... use opposite letter rule</li>
+            <li>Number coding: Find the pattern (×2, +3, etc.) applied to each letter's position</li>
+            <li>Symbol coding: Just map each letter to its given symbol/number</li>
+          </ul>
+
+          <div class="notes-topic">📌 Blood Relations</div>
+          <ul class="notes-list">
+            <li>Father's/Mother's brother = Uncle &nbsp;|&nbsp; Uncle's/Aunt's child = Cousin</li>
+            <li>Father's Father = Grandfather &nbsp;|&nbsp; Mother's Father = Maternal Grandfather</li>
+            <li>Tip: Draw a family tree diagram for every question. Never solve in your head.</li>
+            <li>Son of my father's only son = my son &nbsp;|&nbsp; "Only" is the key word in such questions</li>
+          </ul>
+
+          <div class="notes-topic">📌 Direction & Distance</div>
+          <ul class="notes-list">
+            <li>Always start facing North. East is right, West is left, South is behind.</li>
+            <li>Right turn from North → East | Right turn from East → South | Right turn from South → West</li>
+            <li>Left turn from North → West &nbsp;|&nbsp; Left turn from West → South</li>
+            <li>To find displacement: use Pythagoras theorem for final straight-line distance</li>
+          </ul>
+
+          <div class="notes-topic">📌 Number Series — Common Patterns</div>
+          <ul class="notes-list">
+            <li>+n pattern: 2, 5, 8, 11 → +3 each time</li>
+            <li>×n pattern: 2, 6, 18, 54 → ×3 each time</li>
+            <li>Square pattern: 1, 4, 9, 16, 25 → n²</li>
+            <li>Cube pattern: 1, 8, 27, 64, 125 → n³</li>
+            <li>Fibonacci: 1, 1, 2, 3, 5, 8, 13 → previous two numbers add up</li>
+            <li>Alternating: Two separate series merged — check odd/even positions separately</li>
+          </ul>
+
+          <div class="notes-topic">📌 Mirror & Water Images</div>
+          <ul class="notes-list">
+            <li>Mirror image (vertical mirror): Left↔Right is reversed. Top/Bottom stays same.</li>
+            <li>Water image (horizontal mirror): Top↔Bottom is reversed. Left/Right stays same.</li>
+            <li>Letters with same mirror image: A, H, I, M, O, T, U, V, W, X, Y</li>
+            <li>Numbers with same mirror image: 0, 8</li>
+          </ul>
+
+          <div class="notes-topic">📌 Syllogism — Quick Rules</div>
+          <ul class="notes-list">
+            <li>All A are B + All B are C → All A are C (valid)</li>
+            <li>All A are B + Some B are C → Some A are C (NOT necessarily valid)</li>
+            <li>No A are B + All C are A → No C are B (valid)</li>
+            <li>Use Venn diagrams — draw circles for each statement to check conclusions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- GK NOTES -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#E8F5E9; font-size:22px;">🌍</div>
+        <span class="subject-title">General Awareness — Key Facts to Memorize</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="notes-block">
+          <div class="notes-topic">📌 Indian Constitution — Must Know</div>
+          <ul class="notes-list">
+            <li>Constitution adopted: 26 Nov 1949 &nbsp;|&nbsp; Came into effect: 26 Jan 1950</li>
+            <li>Preamble declares India: Sovereign, Socialist, Secular, Democratic, Republic</li>
+            <li>Fundamental Rights: Articles 12–35 (Right to Equality, Freedom, Religion, Education etc.)</li>
+            <li>DPSP: Article 36–51 (non-justiciable, borrowed from Ireland)</li>
+            <li>President: Head of State | PM: Head of Government | Article 356 = President's Rule</li>
+            <li>Rajya Sabha members: 250 max | Lok Sabha members: 552 max</li>
+            <li>Emergency types: National (Art 352), State (Art 356), Financial (Art 360)</li>
+          </ul>
+
+          <div class="notes-topic">📌 Indian History — Key Events</div>
+          <ul class="notes-list">
+            <li>First Battle of Panipat: 1526 (Babur defeated Ibrahim Lodi — Mughal Empire begins)</li>
+            <li>Plassey 1757 | Buxar 1764 — British power established</li>
+            <li>1857 — First War of Independence (Sepoy Mutiny)</li>
+            <li>INC founded: 1885 by A.O. Hume</li>
+            <li>Non-Cooperation Movement: 1920 | Civil Disobedience: 1930 (Dandi March) | Quit India: 1942</li>
+            <li>Independence: 15 Aug 1947 &nbsp;|&nbsp; Republic: 26 Jan 1950</li>
+            <li>Partition created India + Pakistan on 14–15 Aug 1947</li>
+          </ul>
+
+          <div class="notes-topic">📌 Indian Geography — Key Facts</div>
+          <ul class="notes-list">
+            <li>Largest state by area: Rajasthan &nbsp;|&nbsp; Smallest: Goa</li>
+            <li>Longest river: Ganga (in India) &nbsp;|&nbsp; Longest river in India overall: Indus (but mostly in Pakistan)</li>
+            <li>Highest peak in India: K2 (disputed) / Kangchenjunga (undisputed Indian territory)</li>
+            <li>Tropic of Cancer passes through: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram</li>
+            <li>Largest lake: Vembanad (Kerala) | Largest freshwater lake: Wular (J&K)</li>
+            <li>Sundarbans = largest delta in world (Bengal + Bangladesh)</li>
+          </ul>
+
+          <div class="notes-topic">📌 Science — Quick Facts</div>
+          <ul class="notes-list">
+            <li>Newton's Laws: Inertia | F=ma | Every action has equal & opposite reaction</li>
+            <li>Sound travels fastest in: Solids > Liquids > Gases</li>
+            <li>Light speed: 3×10⁸ m/s &nbsp;|&nbsp; Sound in air: 343 m/s</li>
+            <li>Acid+Base → Salt+Water (neutralization) | pH < 7 = acidic | pH > 7 = basic</li>
+            <li>Blood groups: A, B, AB (universal recipient), O (universal donor)</li>
+            <li>Vitamins: A=Night blindness | B=Beriberi | C=Scurvy | D=Rickets | K=Blood clotting</li>
+            <li>Largest organ: Skin | Largest gland: Liver | Hardest substance in body: Tooth enamel</li>
+            <li>Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in presence of sunlight + chlorophyll)</li>
+          </ul>
+
+          <div class="notes-topic">📌 National Symbols of India</div>
+          <ul class="notes-list">
+            <li>Animal: Bengal Tiger &nbsp;|&nbsp; Bird: Indian Peacock &nbsp;|&nbsp; Flower: Lotus</li>
+            <li>Tree: Banyan &nbsp;|&nbsp; Fruit: Mango &nbsp;|&nbsp; River: Ganga</li>
+            <li>National Song: Vande Mataram (Bankim Chandra) &nbsp;|&nbsp; National Anthem: Jana Gana Mana (Tagore)</li>
+            <li>Currency: Indian Rupee (₹) designed by D. Udaya Kumar (2010)</li>
+          </ul>
+
+          <div class="notes-topic">📌 Important Days (Frequently Asked)</div>
+          <ul class="notes-list">
+            <li>26 Jan — Republic Day &nbsp;|&nbsp; 15 Aug — Independence Day &nbsp;|&nbsp; 2 Oct — Gandhi Jayanti</li>
+            <li>5 Jun — World Environment Day &nbsp;|&nbsp; 8 Mar — International Women's Day</li>
+            <li>1 May — International Labour Day &nbsp;|&nbsp; 14 Nov — Children's Day (Nehru's Birthday)</li>
+            <li>5 Sep — Teachers' Day (Dr. Radhakrishnan's Birthday)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ENGLISH NOTES -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#E3F2FD; font-size:22px;">📝</div>
+        <span class="subject-title">English — Grammar Rules & Vocabulary</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="notes-block">
+          <div class="notes-topic">📌 Tenses — Quick Reference</div>
+          <table style="font-size:13px; margin-top:6px; width:100%;">
+            <thead><tr><th>Tense</th><th>Structure</th><th>Example</th></tr></thead>
+            <tbody>
+              <tr><td>Simple Present</td><td>S + V₁(s/es)</td><td>She <em>goes</em> to school.</td></tr>
+              <tr><td>Present Continuous</td><td>S + is/am/are + V-ing</td><td>She <em>is going</em>.</td></tr>
+              <tr><td>Present Perfect</td><td>S + has/have + V₃</td><td>She <em>has gone</em>.</td></tr>
+              <tr><td>Simple Past</td><td>S + V₂</td><td>She <em>went</em>.</td></tr>
+              <tr><td>Past Continuous</td><td>S + was/were + V-ing</td><td>She <em>was going</em>.</td></tr>
+              <tr><td>Past Perfect</td><td>S + had + V₃</td><td>She <em>had gone</em>.</td></tr>
+              <tr><td>Simple Future</td><td>S + will/shall + V₁</td><td>She <em>will go</em>.</td></tr>
+            </tbody>
+          </table>
+
+          <div class="notes-topic" style="margin-top:14px;">📌 Active & Passive Voice Rules</div>
+          <ul class="notes-list">
+            <li>Active: Subject → does action &nbsp;|&nbsp; Passive: Object becomes subject, action done "by" someone</li>
+            <li>Simple Present: is/am/are + V₃ → "Rice <em>is grown</em> here."</li>
+            <li>Simple Past: was/were + V₃ → "The letter <em>was written</em>."</li>
+            <li>Future: will be + V₃ → "The work <em>will be done</em>."</li>
+            <li>Object pronouns change: I→me, he→him, she→her, they→them, we→us</li>
+          </ul>
+
+          <div class="notes-topic">📌 Articles (A, An, The) — Rules</div>
+          <ul class="notes-list">
+            <li>Use "A" before consonant sounds: a dog, a university (yu sound)</li>
+            <li>Use "An" before vowel sounds: an apple, an hour (silent h)</li>
+            <li>Use "The" for specific/unique things: the Sun, the President, the Taj Mahal</li>
+            <li>No article with: proper nouns, languages, sports, meals (unless specific)</li>
+          </ul>
+
+          <div class="notes-topic">📌 Common Error Spotting Rules</div>
+          <ul class="notes-list">
+            <li>Each/Every/Either/Neither + singular verb: "Each of the boys <em>is</em> present."</li>
+            <li>News/Mathematics/Physics = singular: "The news <em>is</em> good."</li>
+            <li>Comparative: use "than" not "then" — "She is taller <em>than</em> me."</li>
+            <li>Double negative is wrong: "I don't know <em>nothing</em>" → should be "anything"</li>
+            <li>Since = point of time | For = duration of time</li>
+          </ul>
+
+          <div class="notes-topic">📌 100 Important Synonyms (Most Asked in SSC)</div>
+          <ul class="notes-list" style="column-count:2; display:block; padding-left:0;">
+            <li style="display:list-item; list-style:none; padding-left:0;">Abandon = Forsake &nbsp;|&nbsp; Abate = Reduce</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Abhor = Hate &nbsp;|&nbsp; Abridge = Shorten</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Affluent = Wealthy &nbsp;|&nbsp; Agile = Nimble</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Aloof = Distant &nbsp;|&nbsp; Ambiguous = Unclear</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Amiable = Friendly &nbsp;|&nbsp; Appease = Pacify</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Audacious = Bold &nbsp;|&nbsp; Baffle = Perplex</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Benevolent = Kind &nbsp;|&nbsp; Blasphemy = Sacrilege</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Candid = Frank &nbsp;|&nbsp; Capricious = Fickle</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Clandestine = Secret &nbsp;|&nbsp; Coerce = Force</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Concur = Agree &nbsp;|&nbsp; Conquer = Vanquish</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Dearth = Scarcity &nbsp;|&nbsp; Deceit = Fraud</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Diligent = Hardworking &nbsp;|&nbsp; Diminish = Decrease</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Eccentric = Odd &nbsp;|&nbsp; Eloquent = Fluent</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Envy = Jealousy &nbsp;|&nbsp; Eradicate = Eliminate</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Erratic = Irregular &nbsp;|&nbsp; Fabricate = Invent</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Fallacy = Misconception &nbsp;|&nbsp; Ferocious = Fierce</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Frugal = Thrifty &nbsp;|&nbsp; Furious = Enraged</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Gloomy = Dismal &nbsp;|&nbsp; Gracious = Courteous</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Hamper = Hinder &nbsp;|&nbsp; Haughty = Arrogant</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Humble = Modest &nbsp;|&nbsp; Imminent = Impending</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Impede = Obstruct &nbsp;|&nbsp; Insolent = Rude</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Jubilant = Elated &nbsp;|&nbsp; Kindle = Ignite</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Lament = Grieve &nbsp;|&nbsp; Languid = Sluggish</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Lavish = Extravagant &nbsp;|&nbsp; Lethal = Fatal</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Lucid = Clear &nbsp;|&nbsp; Malicious = Spiteful</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Meager = Scanty &nbsp;|&nbsp; Meddle = Interfere</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Menace = Threat &nbsp;|&nbsp; Mimic = Imitate</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Naive = Innocent &nbsp;|&nbsp; Nonchalant = Indifferent</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Obese = Fat &nbsp;|&nbsp; Obsolete = Outdated</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Ominous = Threatening &nbsp;|&nbsp; Pacify = Calm</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Passive = Inactive &nbsp;|&nbsp; Peculiar = Strange</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Perish = Die &nbsp;|&nbsp; Pompous = Arrogant</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Prudent = Wise &nbsp;|&nbsp; Querulous = Complaining</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Reckless = Careless &nbsp;|&nbsp; Reluctant = Unwilling</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Renowned = Famous &nbsp;|&nbsp; Reprimand = Scold</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Resilient = Tough &nbsp;|&nbsp; Savage = Brutal</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Shrewd = Clever &nbsp;|&nbsp; Skeptical = Doubtful</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Sluggish = Slow &nbsp;|&nbsp; Solemn = Serious</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Squander = Waste &nbsp;|&nbsp; Stern = Strict</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Sullen = Moody &nbsp;|&nbsp; Timid = Shy</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Tranquil = Peaceful &nbsp;|&nbsp; Treacherous = Disloyal</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Trivial = Minor &nbsp;|&nbsp; Turbulent = Stormy</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Unanimous = United &nbsp;|&nbsp; Utmost = Maximum</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Vague = Unclear &nbsp;|&nbsp; Valiant = Brave</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Venerate = Respect &nbsp;|&nbsp; Verbose = Wordy</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Vex = Annoy &nbsp;|&nbsp; Vivid = Bright</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Wary = Cautious &nbsp;|&nbsp; Whimsical = Fanciful</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Wrath = Anger &nbsp;|&nbsp; Yearn = Long for</li>
+            <li style="display:list-item; list-style:none; padding-left:0;">Zeal = Enthusiasm &nbsp;|&nbsp; Zenith = Peak</li>
+          </ul>
+
+          <div class="notes-topic" style="margin-top:14px;">📌 Important Idioms & Phrases</div>
+          <ul class="notes-list">
+            <li><strong>A blessing in disguise</strong> — Something good that seemed bad at first</li>
+            <li><strong>Beat around the bush</strong> — Avoid saying what you mean directly</li>
+            <li><strong>Bite the bullet</strong> — Endure a painful situation bravely</li>
+            <li><strong>Break a leg</strong> — Good luck</li>
+            <li><strong>Burn the midnight oil</strong> — Work late into the night</li>
+            <li><strong>Cost an arm and a leg</strong> — Very expensive</li>
+            <li><strong>Hit the nail on the head</strong> — Say something exactly right</li>
+            <li><strong>Let the cat out of the bag</strong> — Reveal a secret accidentally</li>
+            <li><strong>Once in a blue moon</strong> — Very rarely</li>
+            <li><strong>Pull someone's leg</strong> — Joke or tease someone</li>
+            <li><strong>Spill the beans</strong> — Reveal secret information</li>
+            <li><strong>The ball is in your court</strong> — It is your decision now</li>
+            <li><strong>Under the weather</strong> — Feeling ill</li>
+            <li><strong>Add fuel to the fire</strong> — Make a bad situation worse</li>
+            <li><strong>At the drop of a hat</strong> — Without hesitation</li>
+          </ul>
+
+          <div class="notes-topic">📌 One Word Substitutions (Most Asked)</div>
+          <ul class="notes-list">
+            <li>Omniscient = One who knows everything</li>
+            <li>Omnipotent = One who is all-powerful</li>
+            <li>Omnivore = One who eats both plants and animals</li>
+            <li>Philanthropist = One who loves and helps mankind</li>
+            <li>Misanthrope = One who hates mankind</li>
+            <li>Insolvent / Bankrupt = One who cannot pay debts</li>
+            <li>Autobiography = Life story written by oneself</li>
+            <li>Biography = Life story written by another</li>
+            <li>Ambidextrous = One who can use both hands equally</li>
+            <li>Contemporaries = People living at the same time</li>
+            <li>Epitaph = Words written on a tomb</li>
+            <li>Infallible = One who never makes mistakes</li>
+            <li>Invincible = One who cannot be defeated</li>
+            <li>Nostalgia = Longing for the past</li>
+            <li>Posthumous = Occurring after death</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+    <!-- MATHS BOOK 1 -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#FFF3E0; font-size:22px;">📙</div>
+        <div style="flex:1">
+          <div class="subject-title">Fast Track Objective Arithmetic</div>
+          <div style="font-size:12px; color:var(--muted);">Rajesh Verma · Arihant · 🔢 Mathematics</div>
+        </div>
+        <span class="subject-meta" style="background:#FFF3E0; color:#E65100; padding:3px 8px; border-radius:20px; font-size:11px; font-weight:600;">RECOMMENDED #1</span>
+        <span class="chevron" style="margin-left:10px;">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert green" style="margin-top:0; margin-bottom:12px;">
+          <span class="alert-icon">✅</span>
+          <div><strong>Why this book?</strong> Covers all MTS-level topics with shortcuts, trick formulas, and solved examples. Best for beginners starting from zero.</div>
+        </div>
+        <div class="book-study-grid">
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">✅ Chapters to Read (MTS Level)</div>
+            <ul class="bsg-list">
+              <li>Ch 1 – Number System & Simplification</li>
+              <li>Ch 2 – LCM & HCF</li>
+              <li>Ch 3 – Fractions & Decimals</li>
+              <li>Ch 4 – Square & Cube Roots</li>
+              <li>Ch 5 – Percentage</li>
+              <li>Ch 6 – Ratio & Proportion</li>
+              <li>Ch 7 – Average</li>
+              <li>Ch 8 – Profit, Loss & Discount</li>
+              <li>Ch 9 – Simple & Compound Interest</li>
+              <li>Ch 10 – Time & Work</li>
+              <li>Ch 11 – Time, Speed & Distance</li>
+              <li>Ch 15 – Mensuration (2D shapes)</li>
+              <li>Ch 18 – Data Interpretation (Basic)</li>
+            </ul>
+          </div>
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#FDECEA; color:#C0392B;">❌ Chapters to Skip (Too Advanced)</div>
+            <ul class="bsg-list">
+              <li>Ch 12 – Boats & Streams (rare in MTS)</li>
+              <li>Ch 13 – Pipes & Cisterns (optional)</li>
+              <li>Ch 16 – Mensuration 3D (deep)</li>
+              <li>Ch 19 – Trigonometry (not needed)</li>
+              <li>Ch 20 – Geometry (skip for MTS)</li>
+              <li>Ch 21 – Coordinate Geometry</li>
+            </ul>
+            <div class="bsg-head" style="background:#EBF2FF; color:#1e3a7a; margin-top:12px;">📖 How to Use This Book</div>
+            <ul class="bsg-list">
+              <li>Read concept box → solve examples → do exercises at end of chapter</li>
+              <li>Write shortcut formulas in a separate notebook</li>
+              <li>Do each chapter's exercise twice — once on Day 1, once after 7 days</li>
+              <li>Target: finish in 3 weeks (4–5 chapters per week)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MATHS BOOK 2 -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#FFF3E0; font-size:22px;">📒</div>
+        <div style="flex:1">
+          <div class="subject-title">Magical Book on Quicker Maths</div>
+          <div style="font-size:12px; color:var(--muted);">M. Tyra · BSC Publishing · 🔢 Mathematics</div>
+        </div>
+        <span class="subject-meta" style="background:#F3E5F5; color:#6A1B9A; padding:3px 8px; border-radius:20px; font-size:11px; font-weight:600;">SPEED SHORTCUTS</span>
+        <span class="chevron" style="margin-left:10px;">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert blue" style="margin-top:0; margin-bottom:12px;">
+          <span class="alert-icon">💡</span>
+          <div><strong>Use After Fast Track:</strong> This book is purely for learning speed tricks and Vedic Math shortcuts. Do NOT start here — use it as your second Maths book in Month 2.</div>
+        </div>
+        <div class="book-study-grid">
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">✅ Chapters Worth Reading</div>
+            <ul class="bsg-list">
+              <li>Ch 3 – Multiplication Shortcuts</li>
+              <li>Ch 5 – Percentage Quick Methods</li>
+              <li>Ch 7 – Ratio & Proportion Tricks</li>
+              <li>Ch 9 – Average Shortcut Formulas</li>
+              <li>Ch 11 – Profit & Loss Speed Method</li>
+              <li>Ch 14 – Time & Work (LCM Method)</li>
+              <li>Ch 17 – SI & CI Shortcut Formulas</li>
+            </ul>
+          </div>
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#EBF2FF; color:#1e3a7a;">📖 How to Use This Book</div>
+            <ul class="bsg-list">
+              <li>Only read after completing Fast Track basics</li>
+              <li>For each chapter: memorize the formula card, then practice 10–15 questions</li>
+              <li>Make a "Shortcut Cheat Sheet" — one page per chapter</li>
+              <li>Revise cheat sheet every Sunday</li>
+              <li>Target: 30 minutes daily in Month 2 only</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- REASONING -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#F3E5F5; font-size:22px;">📕</div>
+        <div style="flex:1">
+          <div class="subject-title">A Modern Approach to Verbal & Non-Verbal Reasoning</div>
+          <div style="font-size:12px; color:var(--muted);">R.S. Aggarwal · S. Chand · 🧠 Reasoning</div>
+        </div>
+        <span class="subject-meta" style="background:#FFF3E0; color:#E65100; padding:3px 8px; border-radius:20px; font-size:11px; font-weight:600;">RECOMMENDED #1</span>
+        <span class="chevron" style="margin-left:10px;">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert green" style="margin-top:0; margin-bottom:12px;">
+          <span class="alert-icon">✅</span>
+          <div><strong>Why this book?</strong> The gold standard for Reasoning preparation. Covers both verbal and non-verbal with hundreds of practice questions exactly matching SSC MTS pattern.</div>
+        </div>
+        <div class="book-study-grid">
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">✅ Verbal Reasoning Chapters (Must Do)</div>
+            <ul class="bsg-list">
+              <li>Analogy (Word-based)</li>
+              <li>Classification / Odd One Out</li>
+              <li>Series Completion (Number + Alpha)</li>
+              <li>Coding – Decoding</li>
+              <li>Blood Relations</li>
+              <li>Direction Sense Test</li>
+              <li>Ranking & Arrangement</li>
+              <li>Syllogism (Statements & Conclusions)</li>
+              <li>Clocks & Calendar (basic)</li>
+            </ul>
+          </div>
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">✅ Non-Verbal Chapters (Must Do)</div>
+            <ul class="bsg-list">
+              <li>Series (Figure-based)</li>
+              <li>Analogy (Figure-based)</li>
+              <li>Classification (Figure-based)</li>
+              <li>Mirror & Water Images</li>
+              <li>Paper Folding & Cutting</li>
+              <li>Embedded Figures</li>
+              <li>Dice & Cube</li>
+            </ul>
+            <div class="bsg-head" style="background:#EBF2FF; color:#1e3a7a; margin-top:12px;">📖 How to Use</div>
+            <ul class="bsg-list">
+              <li>Do 1 Verbal + 1 Non-Verbal chapter per day</li>
+              <li>For each chapter: read theory → solve all examples → do practice set</li>
+              <li>Time yourself: 30 seconds per question max</li>
+              <li>Revisit wrong questions after 3 days</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#E3F2FD; font-size:22px;">📘</div>
+        <div style="flex:1">
+          <div class="subject-title">Objective General English</div>
+          <div style="font-size:12px; color:var(--muted);">S.P. Bakshi · Arihant · 📝 English</div>
+        </div>
+        <span class="subject-meta" style="background:#FFF3E0; color:#E65100; padding:3px 8px; border-radius:20px; font-size:11px; font-weight:600;">RECOMMENDED #1</span>
+        <span class="chevron" style="margin-left:10px;">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert green" style="margin-top:0; margin-bottom:12px;">
+          <span class="alert-icon">✅</span>
+          <div><strong>Why this book?</strong> Most comprehensive English book for SSC exams. Covers grammar rules, vocabulary, and all question types with explanations and practice exercises.</div>
+        </div>
+        <div class="book-study-grid">
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">✅ Grammar Chapters (Must Do)</div>
+            <ul class="bsg-list">
+              <li>Parts of Speech (Noun, Pronoun, Verb…)</li>
+              <li>Tenses (all 12 tenses with rules)</li>
+              <li>Articles (A, An, The — rules)</li>
+              <li>Prepositions (in/on/at/by/with)</li>
+              <li>Subject-Verb Agreement</li>
+              <li>Active & Passive Voice</li>
+              <li>Direct & Indirect Speech</li>
+              <li>Error Spotting Rules</li>
+              <li>Sentence Improvement</li>
+            </ul>
+          </div>
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">✅ Vocabulary & Other Chapters</div>
+            <ul class="bsg-list">
+              <li>Synonyms & Antonyms (500 word list)</li>
+              <li>One Word Substitution</li>
+              <li>Idioms & Phrases</li>
+              <li>Spelling Rules</li>
+              <li>Fill in the Blanks (Cloze Test)</li>
+              <li>Reading Comprehension (Passage-based)</li>
+              <li>Para Jumbles (Sentence Rearrangement)</li>
+            </ul>
+            <div class="bsg-head" style="background:#EBF2FF; color:#1e3a7a; margin-top:12px;">📖 How to Use</div>
+            <ul class="bsg-list">
+              <li>Grammar first (Month 1), then Vocabulary (Month 2)</li>
+              <li>Learn 15 new words DAILY — write in notebook with meaning + sentence</li>
+              <li>Do Comprehension passages daily (improves all skills)</li>
+              <li>Practice Error Spotting — 20 sentences per day from Month 2</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- WORD POWER -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#E3F2FD; font-size:22px;">📗</div>
+        <div style="flex:1">
+          <div class="subject-title">Word Power Made Easy</div>
+          <div style="font-size:12px; color:var(--muted);">Norman Lewis · 📝 English Vocabulary</div>
+        </div>
+        <span class="subject-meta" style="background:#E8F5E9; color:#1A7A4A; padding:3px 8px; border-radius:20px; font-size:11px; font-weight:600;">VOCAB BOOSTER</span>
+        <span class="chevron" style="margin-left:10px;">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert blue" style="margin-top:0; margin-bottom:12px;">
+          <span class="alert-icon">💡</span>
+          <div><strong>Use alongside S.P. Bakshi:</strong> This is purely a vocabulary builder. Read 1 session daily (20–30 min). It teaches word roots, prefixes, suffixes — so you can guess meanings of NEW words too.</div>
+        </div>
+        <div class="book-study-grid">
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">✅ Sessions to Cover</div>
+            <ul class="bsg-list">
+              <li>Session 1–5: How words are built (roots)</li>
+              <li>Session 6–10: People & Personality words</li>
+              <li>Session 11–15: Words about Medicine & Science</li>
+              <li>Session 16–20: Power, Control, Leadership words</li>
+              <li>Session 21–25: Emotion & Feeling words</li>
+              <li>Session 26–30: Thinking & Intelligence words</li>
+              <li>Final: 3500 word vocabulary list (skim + mark unfamiliar)</li>
+            </ul>
+          </div>
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#EBF2FF; color:#1e3a7a;">📖 How to Use</div>
+            <ul class="bsg-list">
+              <li>Don't read it like a novel — do 1 session per day (30 min max)</li>
+              <li>Write new words in a "Word Diary" with meaning + antonym</li>
+              <li>Revise Word Diary every 3 days</li>
+              <li>Use newly learnt words to make 1 sentence daily</li>
+              <li>Test yourself with book's built-in quizzes at end of each session</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LUCENT GK -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#E8F5E9; font-size:22px;">📚</div>
+        <div style="flex:1">
+          <div class="subject-title">Lucent's General Knowledge</div>
+          <div style="font-size:12px; color:var(--muted);">Lucent Publications · 🌍 General Awareness</div>
+        </div>
+        <span class="subject-meta" style="background:#FFF3E0; color:#E65100; padding:3px 8px; border-radius:20px; font-size:11px; font-weight:600;">MUST HAVE</span>
+        <span class="chevron" style="margin-left:10px;">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert green" style="margin-top:0; margin-bottom:12px;">
+          <span class="alert-icon">✅</span>
+          <div><strong>Bible of GK preparation.</strong> Almost every static GK question in SSC MTS has been asked from this book. Read it at least twice cover to cover.</div>
+        </div>
+        <div class="book-study-grid">
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">✅ High Priority Chapters</div>
+            <ul class="bsg-list">
+              <li>Indian History — Ancient, Medieval, Modern</li>
+              <li>Indian Geography — Physical, Climate, Rivers</li>
+              <li>World Geography — Continents, Capitals, Oceans</li>
+              <li>Indian Polity — Constitution, Parliament, President</li>
+              <li>Indian Economy — Budget, GDP, Banks, RBI</li>
+              <li>General Science — Biology basics (human body, diseases)</li>
+              <li>General Science — Physics basics (sound, light, electricity)</li>
+              <li>General Science — Chemistry basics (elements, acids/bases)</li>
+              <li>Static GK — National symbols, awards, sports records</li>
+            </ul>
+          </div>
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#FDECEA; color:#C0392B;">❌ Chapters to Skim Only</div>
+            <ul class="bsg-list">
+              <li>Deep Art & Architecture details (1–2 questions max)</li>
+              <li>Detailed Classical Dance forms (know names only)</li>
+              <li>Very old pre-Vedic history dates</li>
+            </ul>
+            <div class="bsg-head" style="background:#EBF2FF; color:#1e3a7a; margin-top:12px;">📖 How to Use</div>
+            <ul class="bsg-list">
+              <li>Read 1 chapter daily — don't memorize, understand</li>
+              <li>After each chapter: make a 1-page bullet-point summary</li>
+              <li>Revise summaries every weekend (not the full book)</li>
+              <li>Read full book once in Month 1, summaries only in Month 2–3</li>
+              <li>Highlight facts with ★ that appear repeatedly across chapters</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KIRAN PREVIOUS PAPERS -->
+    <div class="subject-block">
+      <div class="subject-header" onclick="toggleSubject(this)">
+        <div class="subject-icon" style="background:#FFF8E1; font-size:22px;">📓</div>
+        <div style="flex:1">
+          <div class="subject-title">SSC MTS Previous Year Papers</div>
+          <div style="font-size:12px; color:var(--muted);">Kiran Publication · 📋 Full Practice</div>
+        </div>
+        <span class="subject-meta" style="background:#E8F5E9; color:#1A7A4A; padding:3px 8px; border-radius:20px; font-size:11px; font-weight:600;">START MONTH 2</span>
+        <span class="chevron" style="margin-left:10px;">▾</span>
+      </div>
+      <div class="subject-body">
+        <div class="alert blue" style="margin-top:0; margin-bottom:12px;">
+          <span class="alert-icon">💡</span>
+          <div><strong>Don't start this in Month 1.</strong> Previous year papers are your most valuable resource — use them only after basics are done. Treat each paper like a real exam.</div>
+        </div>
+        <div class="book-study-grid">
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">✅ How to Use Previous Year Papers</div>
+            <ul class="bsg-list">
+              <li>Attempt paper under real exam conditions (90 min, no breaks)</li>
+              <li>Do NOT check answers while solving</li>
+              <li>After exam: check all answers, note wrong ones</li>
+              <li>For each wrong answer: find why you got it wrong — concept gap, silly mistake, or time pressure</li>
+              <li>Enter all wrong questions in your Error Log notebook</li>
+              <li>Re-attempt the same paper after 1 week — score should improve</li>
+            </ul>
+          </div>
+          <div class="bsg-col">
+            <div class="bsg-head" style="background:#EBF2FF; color:#1e3a7a;">📅 Paper Attempt Schedule</div>
+            <ul class="bsg-list">
+              <li>Month 2, Week 3: 1 paper/week (section-wise analysis)</li>
+              <li>Month 2, Week 4: 2 papers/week</li>
+              <li>Month 3, Week 1–2: 3 papers/week</li>
+              <li>Month 3, Week 3–4: Daily mock + paper on weekends</li>
+              <li>Last 3 days: Only revision, no new papers</li>
+            </ul>
+            <div class="alert red" style="margin-top:12px; margin-bottom:0; font-size:13px;">
+              <span class="alert-icon">⚠️</span>
+              <div>Never solve papers in "study mode" — always simulate exam hall conditions for maximum benefit.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FREE RESOURCES -->
+    <div class="card" style="margin-top:14px;">
+      <h3>📱 Free Online Resources (No Books Needed)</h3>
+      <div class="book-study-grid" style="margin-top:12px;">
+        <div class="bsg-col">
+          <div class="bsg-head" style="background:#E8F5E9; color:#1A7A4A;">🎥 YouTube Channels (Free Lectures)</div>
+          <ul class="bsg-list">
+            <li><strong>SSC Wallah (PW)</strong> — Full MTS course, free</li>
+            <li><strong>Adda247</strong> — Subject-wise daily classes</li>
+            <li><strong>Study IQ</strong> — GK + Current Affairs</li>
+            <li><strong>Wifistudy</strong> — Maths tricks & shortcuts</li>
+            <li><strong>Unacademy SSC</strong> — Reasoning & English</li>
+          </ul>
+        </div>
+        <div class="bsg-col">
+          <div class="bsg-head" style="background:#EBF2FF; color:#1e3a7a;">🖥️ Mock Test Platforms</div>
+          <ul class="bsg-list">
+            <li><strong>Testbook.com</strong> — Free mocks + analysis</li>
+            <li><strong>Oliveboard</strong> — SSC MTS free mocks</li>
+            <li><strong>Adda247 App</strong> — Free + paid test series</li>
+            <li><strong>GKToday.in</strong> — Daily current affairs (free)</li>
+            <li><strong>ssc.gov.in</strong> — Official old question papers</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRATEGY -->
+  <section id="strategy">
+    <div class="section-title">Exam Day Strategy & Pro Tips</div>
+
+    <div class="tips-grid">
+      <div class="tip-card">
+        <div class="tip-icon">⏱️</div>
+        <h4>Time Management</h4>
+        <p>Spend ~20 min on English, ~20 min on GK, ~25 min on Reasoning, ~25 min on Maths. Don't get stuck.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">🎯</div>
+        <h4>Attempt Strategy</h4>
+        <p>No negative marking → attempt ALL 90 questions. Easy ones first, then hard. Never leave any blank.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">📊</div>
+        <h4>Section Order</h4>
+        <p>Start with GK (fastest), then English, then Reasoning, then Maths. Maximize easy marks first.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">📓</div>
+        <h4>Error Log</h4>
+        <p>Maintain a notebook of all wrong answers from mocks. Revise it every weekend — this alone can boost 15–20 marks.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">🔁</div>
+        <h4>Revision Cycle</h4>
+        <p>Revise each topic at 3-day, 7-day, and 21-day intervals. Spaced repetition is scientifically proven to work.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-icon">😴</div>
+        <h4>Rest & Health</h4>
+        <p>8 hours of sleep is non-negotiable. Brain consolidates memory during sleep. Overtired studying is counterproductive.</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px;">
+      <h3>🏆 Cut-Off Insight (Previous Years)</h3>
+      <p style="margin-bottom:10px;">SSC MTS cut-offs vary by zone and category. General guidance based on historical trends:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Category</th><th>Expected Tier 1 Cut-Off (Approx.)</th></tr></thead>
+          <tbody>
+            <tr><td>General (UR)</td><td>130 – 160 / 270</td></tr>
+            <tr><td>OBC</td><td>120 – 150 / 270</td></tr>
+            <tr><td>SC</td><td>105 – 130 / 270</td></tr>
+            <tr><td>ST</td><td>95 – 120 / 270</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:12px; color:var(--muted); margin-top:8px;">* These are indicative. Always check official SSC notifications for actual cut-offs for your zone.</p>
+    </div>
+
+    <div class="alert red">
+      <span class="alert-icon">⚠️</span>
+      <div><strong>Common Mistakes to Avoid:</strong> Studying too many books (stick to 1–2 per subject). Ignoring mock tests. Skipping revision. Neglecting GK (it's the highest marks section). Starting too late — 3 months minimum preparation is essential.</div>
+    </div>
+  </section>
+
+  <!-- TRACKER -->
+  <section id="tracker">
+    <div id="tracker">
+      <h3>✅ My Preparation Checklist</h3>
+      <div class="tracker-items">
+        <div class="tracker-item" onclick="toggleCheck(this)">
+          <div class="tracker-check"></div>
+          <span class="tracker-label">Downloaded latest SSC MTS notification</span>
+        </div>
+        <div class="tracker-item" onclick="toggleCheck(this)">
+          <div class="tracker-check"></div>
+          <span class="tracker-label">Collected all books & study material</span>
+        </div>
+        <div class="tracker-item" onclick="toggleCheck(this)">
+          <div class="tracker-check"></div>
+          <span class="tracker-label">Created daily study timetable</span>
+        </div>
+        <div class="tracker-item" onclick="toggleCheck(this)">
+          <div class="tracker-check"></div>
+          <span class="tracker-label">Completed Maths foundation topics</span>
+        </div>
+        <div class="tracker-item" onclick="toggleCheck(this)">
+          <div class="tracker-check"></div>
+          <span class="tracker-label">Completed Reasoning all chapters</span>
+        </div>
+        <div class="tracker-item" onclick="toggleCheck(this)">
+          <div class="tracker-check"></div>
+          <span class="tracker-label">Finished Lucent GK (full book)</span>
+        </div>
+        <div class="tracker-item" onclick="toggleCheck(this)">
+          <div class="tracker-check"></div>
+          <span class="tracker-label">Covered English Grammar & 500 vocab words</span>
+        </div>
+        <div class="tracker-item" onclick="toggleCheck(this)">
+          <div class="tracker-check"></div>
+          <span class="tracker-label">Given 10+ full mock tests</span>
+        </div>
+        <div class="tracker-item" onclick="toggleCheck(this)">
+          <div class="tracker-check"></div>
+          <span class="tracker-label">Solved 5 previous year papers</span>
+        </div>
+        <div class="tracker-item" onclick="toggleCheck(this)">
+          <div class="tracker-check"></div>
+          <span class="tracker-label">Revised all subjects (final revision)</span>
+        </div>
+      </div>
+      <div class="progress-bar-wrap">
+        <div class="progress-bar-fill" id="progressFill"></div>
+      </div>
+      <div class="progress-text" id="progressText">0 / 10 completed</div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>SSC MTS Complete Cracker Guide · Built for serious aspirants · Best of luck! <span>आप सफल होंगे 🎯</span></p>
+</footer>
+
+<script>
+  function toggleSubject(header) {
+    header.classList.toggle('open');
+    const body = header.nextElementSibling;
+    body.classList.toggle('open');
+  }
+
+  function toggleCheck(item) {
+    item.classList.toggle('done');
+    item.querySelector('.tracker-check').textContent = item.classList.contains('done') ? '✓' : '';
+    updateProgress();
+  }
+
+  function updateProgress() {
+    const items = document.querySelectorAll('.tracker-item');
+    const done = document.querySelectorAll('.tracker-item.done').length;
+    const pct = Math.round((done / items.length) * 100);
+    document.getElementById('progressFill').style.width = pct + '%';
+    document.getElementById('progressText').textContent = `${done} / ${items.length} completed (${pct}%)`;
+  }
+
+  // Smooth scroll + active nav
+  const navLinks = document.querySelectorAll('nav a');
+  navLinks.forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  const sections = document.querySelectorAll('section[id]');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        const active = document.querySelector(`nav a[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -50% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
